@@ -12,13 +12,18 @@
 
 ```
 sudo dpkg-reconfigure locales 
-sudo apt install python3-pip python3-scipy python3-pandas python3-h5py python3-requests python3-pil python3-skimage
-pip3 install --upgrade pandas
-pip3 install rectpack pysmb 
+sudo apt install python3-pip
+
 git clone https://github.com/joefutrelle/pyifcb.git
-cd pyifcb
-sudo python3 setup.py install
-sudo apt install python3-psycopg2
+
+python3 -m pip install --user virtualenv
+python3 -m virtualenv test
+source test/bin/activate
+# in virtual env
+pip install psycopg2
+pip install /path/to/pyifcb
+deactivate
+
 git clone https://github.com/WHOIGit/wip-comms-ifcb-imagedb.git
 ```
 
