@@ -17,8 +17,8 @@ sudo apt install python3-pip
 git clone https://github.com/joefutrelle/pyifcb.git
 
 python3 -m pip install --user virtualenv
-python3 -m virtualenv test
-source test/bin/activate
+python3 -m virtualenv testenv
+source testenv/bin/activate
 # in virtual env
 pip install psycopg2
 pip install /path/to/pyifcb
