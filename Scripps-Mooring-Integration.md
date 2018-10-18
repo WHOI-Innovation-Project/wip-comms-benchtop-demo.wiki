@@ -10,20 +10,19 @@
 
 ## Install Python code
 
+Dependencies (in live-build image now):
 ```
-sudo dpkg-reconfigure locales 
-sudo apt install python3-pip
+# for pyifcb
+sudo apt install python3 python3-scipy python3-pandas python3-h5py python3-requests python3-pil python3-skimage python3-pip
+sudo -H python3 -m pip install rectpack pysmb
 
+# for wip-comms-ifcb-imagedb
+sudo apt install python3-psycopg2
+```
+
+```
 git clone https://github.com/joefutrelle/pyifcb.git
-
-python3 -m pip install --user virtualenv
-python3 -m virtualenv testenv
-source testenv/bin/activate
-# in virtual env
-pip install psycopg2
-pip install /path/to/pyifcb
-deactivate
-
+sudo python3 -m pip install pyifcb
 git clone https://github.com/WHOIGit/wip-comms-ifcb-imagedb.git
 ```
 
