@@ -8,14 +8,34 @@ The software deployed in the IFCB is a blend of open source projects to demonstr
 
 ### Physical
 
-* PCB designed to be integrated into mounted in pressure housing. STL model: 
+* Payload PCB designed to be integrated into mounted in pressure housing. 
+  * [3D Model (STL)](https://github.com/WHOIGit/wip-comms-benchtop-demo/blob/master/resources/payload-model.stl)
+  * [Mounting Holes](https://drive.google.com/file/d/1u3vrADELqmrgahrt6xaAzDk4Q2hO1flS/view?usp=sharing)
+* Raspberry Pi Compute Module 3 (CM3) uses standard SO-DIMM RAM physical connector to attach to Payload board
+  * [CM3 Datasheet](https://drive.google.com/file/d/19iYf_Pz9Aj6aQpXl59zFSOQiQ_mxER_W/view?usp=sharing)
+* Power connector is 1.7mm ID, 4.0mm OD barrel plug
+  * [Digikey Part CP-2194-ND](https://www.digikey.com/product-detail/en/tensility-international-corp/CA-2194/CP-2194-ND/568584): barrel plug to wire leads
+* USB connectors use standard ATX motherboard 9-pin dual USB headers
+  * [StarTech Part USBMBADAPT](https://www.startech.com/Cables/USB-2.0/Internal-and-Panel-Mount/6-USB-A-Female-to-Motherboard-Header-Adapter~USBMBADAPT): For USB-A breakout.
 
 ### Power
 
+* Nominal (under benchtest load for 2018 Scripps IFCB deployment)
+  * Voltage: 5V
+  * Power: 2.5W
+* Under load (using `stress -c 4` CPU stress test) 
+  * Voltage: 5V
+  * Power: 5W
+
 ### Software
+
+
 
 ### Communications
 
 ## Parts
 
 ## Services Provided 
+
+
+[[resources/shore.png]]
