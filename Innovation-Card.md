@@ -24,7 +24,7 @@ This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that 
 
 ![](https://docs.google.com/uc?id=1vYLUMdfHI5PSOnNUSVooaOY2gAoAvcXo)
 
-* Payload PCB designed to be integrated into mounted in pressure housing. 
+* Payload PCB designed to be integrated and mounted in pressure housing. 
   * [3D Model (STL)](https://github.com/WHOIGit/wip-comms-benchtop-demo/blob/master/resources/payload-model.stl)
   * [Mounting Holes](https://drive.google.com/file/d/1u3vrADELqmrgahrt6xaAzDk4Q2hO1flS/view?usp=sharing)
 * Raspberry Pi Compute Module 3 (CM3) uses standard SO-DIMM RAM physical connector to attach to Payload board
