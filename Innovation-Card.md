@@ -53,7 +53,7 @@ This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that 
 
 ### Hardware 
 
-* [GobySoft Geppetto "Prototype3" Board](https://drive.google.com/file/d/1LOwqf8TB5wdNisgENqucIUIvl4Qm13IH/view?usp=sharing)
+* [GobySoft Geppetto "Prototype3" Board](https://drive.google.com/file/d/1LOwqf8TB5wdNisgENqucIUIvl4Qm13IH/view?usp=sharing). Built using https://geppetto.gumstix.com/
   * CPU: Raspberry Pi Compute Module 3
   * USB Hub: MicroChip USB2517-JZX USB 2.0 Hi-Speed 7-Port Hub Controller
   * Sensors: 
@@ -101,5 +101,6 @@ This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that 
 
 ## Services Provided 
 
-
+ * Progressive transmission over slow links of visual imagery. The operator receives a progressively enhance image as more data are available shore side.
 [[resources/shore.png]]
+ * 
