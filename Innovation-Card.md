@@ -8,6 +8,8 @@ The software deployed in the IFCB is a blend of open source projects to demonstr
 
 ### Physical
 
+![](https://docs.google.com/uc?id=1vYLUMdfHI5PSOnNUSVooaOY2gAoAvcXo)
+
 * Payload PCB designed to be integrated into mounted in pressure housing. 
   * [3D Model (STL)](https://github.com/WHOIGit/wip-comms-benchtop-demo/blob/master/resources/payload-model.stl)
   * [Mounting Holes](https://drive.google.com/file/d/1u3vrADELqmrgahrt6xaAzDk4Q2hO1flS/view?usp=sharing)
