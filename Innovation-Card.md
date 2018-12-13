@@ -29,7 +29,7 @@ This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that 
   * Voltage: 5V
   * Power: 5W
 
-### Software
+### Software / Communications
 
 [IFCB Deployment Software Structure Diagram](https://drive.google.com/file/d/1pozIHotOhCrAVI8i4j5eGcXjjzItmoOG/view?usp=sharing)
 
@@ -49,9 +49,43 @@ This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that 
   * Physical: OpenVPN or Iridium RUDICS (_in progress_)
   * Application: UDP and Iridium Implementations of [goby::InterVehiclePortal](http://gobysoft.org/doc/3.0/classgoby_1_1InterVehiclePortal.html)
 
-### Communications
-
 ## Parts
+
+### Hardware 
+
+* [GobySoft Geppetto "Prototype3" Board](https://drive.google.com/file/d/1LOwqf8TB5wdNisgENqucIUIvl4Qm13IH/view?usp=sharing)
+  * CPU: Raspberry Pi Compute Module 3
+  * USB Hub: MicroChip USB2517-JZX USB 2.0 Hi-Speed 7-Port Hub Controller
+  * Sensors: 
+     * Humidity (also measures temperature): [Silicon Labs Si7021-A20](https://www.silabs.com/documents/public/data-sheets/Si7021-A20.pdf)
+     * Temperature: [TI TMP102](http://www.ti.com.cn/cn/lit/ds/symlink/tmp102.pdf)
+     * Pressure: [MS5611-01BA03 Barometric Pressure Sensor](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FMS5611-01BA03%7FB3%7Fpdf%7FEnglish%7FENG_DS_MS5611-01BA03_B3.pdf%7FCAT-BLPS0036)
+     * GPS (for surface applications): [Neo-7M GNSS GPS receiver](https://www.u-blox.com/sites/default/files/products/documents/NEO-7_DataSheet_(UBX-13003830).pdf)
+        * Requires separate SMA antenna
+
+### Software
+
+* Goby3 Nested Communications Middleware
+   * Owner: [GobySoft](http://gobysoft.org)
+   * License: Open Source: LGPL (libraries) / GPL (binaries)
+   * [Source code](https://github.com/GobySoft/goby3)
+   * [Developers' Manual](http://gobysoft.org/doc/3.0/)
+   * [Examples](https://github.com/GobySoft/goby3-examples)
+   * [Conference Paper](http://gobysoft.org/dl/schneider-auv-2016-goby3.pdf): _Goby3: A new open-source middleware for nested communication on autonomous marine vehicles_. IEEE AUV 2016, Tokyo, Japan.
+* Progressive Imagery library and ROS/Goby3 applications.
+   * Owner: [WHOI NDSF](https://ndsf.whoi.edu/)
+   * License: Not currently open source; hopefully in the near future.
+* Ocean Observatories Initiative (OOI) cgsn-mooring toolbox
+   * Owner: [WHOI OOI CGSN](https://oceanobservatories.org/)
+   * License: Open Source: GPL
+   * [Source code](https://bitbucket.org/ooicgsn/cgsn-mooring)
+   * [Documentation](https://bitbucket.org/ooicgsn/cgsn-mooring/src/master/src/doc/markdown/doc_00-main.md?at=master&fileviewer=file-view-default)
+* pyifcb - Imaging FlowCytobot Python API, generation 2
+   * Owner: WHOI
+   * License: Open Source: MIT
+   * [Source code](https://github.com/joefutrelle/pyifcb)
+
+
 
 ## Services Provided 
 
