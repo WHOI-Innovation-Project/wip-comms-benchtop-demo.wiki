@@ -65,6 +65,10 @@ This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that 
 
 ### Software
 
+* wip-comms-demo: Libraries and Goby3 Applications for this demonstration
+   * Owner: WHOI Innovation Project
+   * [Source code](https://github.com/WHOIGit/wip-comms-benchtop-demo)
+   * [Documentation](https://github.com/WHOIGit/wip-comms-benchtop-demo/blob/master/src/doc/markdown/doc_00-main.md)
 * Goby3 Nested Communications Middleware
    * Owner: [GobySoft](http://gobysoft.org)
    * License: Open Source: LGPL (libraries) / GPL (binaries)
@@ -72,10 +76,15 @@ This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that 
    * [Developers' Manual](http://gobysoft.org/doc/3.0/)
    * [Examples](https://github.com/GobySoft/goby3-examples)
    * [Conference Paper](http://gobysoft.org/dl/schneider-auv-2016-goby3.pdf): _Goby3: A new open-source middleware for nested communication on autonomous marine vehicles_. IEEE AUV 2016, Tokyo, Japan.
+* Dynamic Compact Control Language (DCCL)
+   * Owner: [GobySoft](http://gobysoft.org)
+   * License: Open Source: LGPL (libraries) / GPL (binaries)
+   * [Source code](https://github.com/GobySoft/dccl)
+   * [Documentation](http://libdccl.org/)
 * Progressive Imagery library and ROS/Goby3 applications.
    * Owner: [WHOI NDSF](https://ndsf.whoi.edu/)
    * License: Not currently open source; hopefully in the near future.
-* Ocean Observatories Initiative (OOI) cgsn-mooring toolbox
+* Ocean Observatories Initiative (OOI) `cgsn-mooring` toolbox
    * Owner: [WHOI OOI CGSN](https://oceanobservatories.org/)
    * License: Open Source: GPL
    * [Source code](https://bitbucket.org/ooicgsn/cgsn-mooring)
@@ -84,7 +93,10 @@ This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that 
    * Owner: WHOI
    * License: Open Source: MIT
    * [Source code](https://github.com/joefutrelle/pyifcb)
-
+* wip-comms-ifcb-imagedb: Writes IFCB images and minimal metadata to a PostgreSQL database in ppm format
+   * Owner: WHOI
+   * License: Open Source: MIT
+   * [Source code](https://github.com/WHOIGit/wip-comms-ifcb-imagedb)
 
 
 ## Services Provided 
