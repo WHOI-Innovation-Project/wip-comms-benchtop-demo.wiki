@@ -1,8 +1,22 @@
 # Innovation Card: GobySoft Progressive Imagery Payload
 
+## Introduction
+
 This payload is a hybrid hardware/software rapid prototyping effort as a collaboration between GobySoft and the WHOI Innovation Project for use on a variety of mooring and AUV systems. The hardware is designed from low-cost IoT components and built using Gumstix's Geppetto service, and runs a Raspberry Pi Compute Compute module and various communications interfaces.
 
 This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that is a blend of open source projects to demonstrate progressive image transmission over slow links: the Goby3 middleware from GobySoft, the Progressive Imagery code from WHOI NDSF, and cgsn-mooring software from WHOI OOI. This software suite allows online transmission of IFCB images with improving quality as more network throughput is available. In addition, we have a placeholder for classification using future advanced techniques such as machine learning algorithms. 
+
+
+## Services Provided 
+
+ * Progressive transmission over slow links of visual imagery. The operator receives a progressively enhance image as more data are available shore side:
+   * Example of single progressive image (on loop):
+     [[resources/ifcb-animated2.gif]]
+   * Prototype user interface for multiple images:   
+     [[resources/shore.png]]
+ * Stub for classification of images
+   * Only images exceeding a certain size and of a defined aspect ratio are transmitted.
+   * This stub [wip_comms_classifier](https://github.com/WHOIGit/wip-comms-benchtop-demo/tree/master/src/bin/sandbox/classifier) could be expanded to take advantage of machine learning techniques.
 
 ## Connections
 
@@ -98,9 +112,3 @@ This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that 
    * License: Open Source: MIT
    * [Source code](https://github.com/WHOIGit/wip-comms-ifcb-imagedb)
 
-
-## Services Provided 
-
- * Progressive transmission over slow links of visual imagery. The operator receives a progressively enhance image as more data are available shore side.
-[[resources/shore.png]]
- * 
