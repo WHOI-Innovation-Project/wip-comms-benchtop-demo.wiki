@@ -9,7 +9,7 @@ This payload was deployed in the Imaging Flow CytoBot (IFCB) with software that 
 
 ## Services Provided 
 
- * *Progressive transmission over slow links* of visual imagery. The operator receives a progressively enhance image as more data are available shore side:
+ * **Progressive transmission over slow links** of visual imagery. The operator receives a progressively enhance image as more data are available shore side:
    * Example of single progressive image (on loop):
      [[resources/ifcb-animated2.gif]]
    * Prototype user interface for multiple images:   
